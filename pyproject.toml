@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "annlite"
+version = "3.0.0"
+description = "A low-memory SSD vector index"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+build = ["faiss-cpu"]
+
+[project.scripts]
+annlite = "annlite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]

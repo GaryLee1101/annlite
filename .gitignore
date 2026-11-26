@@ -1,0 +1,53 @@
+# Native and Python builds
+/build/
+/build-*/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+*.o
+*.a
+*.so
+*.dylib
+/search_example
+/dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+/.venv/
+/.pytest_cache/
+.coverage
+
+# Local datasets, indexes and benchmark outputs
+/data/
+/datasets/
+/indexes/
+/runs/
+/results/
+*.idx
+*.index
+*.bin
+*.fbin
+*.u8bin
+*.ibin
+*.fvecs
+*.bvecs
+*.ivecs
+*.npy
+*.npz
+*.faiss
+*.log
+/profile.json
+/tuned.json
+
+# Editor and local configuration
+/.idea/
+/.vscode/
+/.env
+.DS_Store
+*~
+
+# Vendored license notice
+!/third_party/nlohmann/LICENSE.txt
+!/CMakeLists.txt
